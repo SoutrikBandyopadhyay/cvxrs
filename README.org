@@ -1,0 +1,5 @@
+#+title: Convex Optimization in Rust
+#+author: Soutrik Bandyopadhyay
+
+
+This is a project to learn the inner workings of a convex optimization solver.
