@@ -3,3 +3,12 @@
 
 
 This is a project to learn the inner workings of a convex optimization solver.
+
+
+* Goals
+
+1. Automatic forward differentiation that computes the gradient and hessian of the objective functions and constraints
+   
+2. Have a macro cvx![] that defines the convex optimization problem
+
+3. Automatic selection of problem type and the solution methods.

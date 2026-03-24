@@ -22,5 +22,8 @@ fn main() {
     let ans = LU::new(a).solve(&b);
     println!("ans = {:?}", &ans);
     let ans = LU::new(c).solve(&b);
-    println!("ans = {:?}", &ans)
+    println!("ans = {:?}", &ans);
+
+    let c = vector![1.0];
+    println!("&c = {:#?}", &c);
 }
